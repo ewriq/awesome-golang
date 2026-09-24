@@ -149,6 +149,7 @@ _Database Drivers_
 *   [testcontainers-go](https://github.com/testcontainers/testcontainers-go) - A library that automates test environments by programmatically creating and managing Docker containers (PostgreSQL, Redis, Kafka, etc.) for integration tests.
 *   [GoMock](https://github.com/uber-go/mock) - A standard framework used to isolate dependencies in unit tests by generating mock implementations from interfaces.
 *   [gofakeit](https://github.com/brianvoe/gofakeit) - A library that makes it easy to generate random and fake data (name, address, credit card, etc.) for tests.
+*   [Mock Jutsu](https://github.com/altansayan/mock-jutsu-api) - Checksum-valid financial and identity test data generator (IBAN MOD-97, Luhn cards, TCKN, ISIN), plus real registered BIC/SWIFT codes. No native Go SDK, but usable via its REST API.
 *   [goreleaser](https://github.com/goreleaser/goreleaser) - A fantastic automation tool that compiles your Go projects for different operating systems and architectures, archives them, creates release notes, and publishes them to platforms like GitHub.
 *   [gox](https://github.com/mitchellh/gox) - A simple, parallel-running cross-compilation tool for Go.
 *   [swaggo/swag](https://github.com/swaggo/swag) - A tool that automatically generates Swagger 2.0 / OpenAPI documentation from Go code comments.
