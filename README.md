@@ -181,6 +181,7 @@ _Database Drivers_
 *   [Simple Calculator with Go WebAssembly](https://tutorialedge.net/golang/go-webassembly-tutorial/)
 *   [Go Examples 101](https://github.com/Hasan-Kilici/go-examples)
 *   [Golang E-commerce Guide (Ponzu CMS)](https://snipcart.com/blog/golang-ecommerce-ponzu-cms-demo)
+*   [Domain-Driven Design in Go](https://sklinkert.github.io/go-ddd/) – 9-chapter tutorial and reference project covering DDD, Clean Architecture, CQRS, sqlc, transactional outbox, and Testcontainers-Go.
 
 🗃️ Database & Cache
 
