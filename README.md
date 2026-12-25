@@ -113,6 +113,7 @@ _Database Drivers_
 *   [**govulncheck**](https://pkg.go.dev/golang.org/x/vuln/cmd/govulncheck) - The Go team's official security tool. It scans your project's dependencies to detect packages with known vulnerabilities. It stands out by only reporting vulnerabilities that your code actually calls.
 *   [**gosec**](https://github.com/securego/gosec) - A linting tool that statically analyzes Go source code to detect common security vulnerabilities like SQL injection, hardcoded credentials, and insecure blocks.
 *   [**mkcert**](https://github.com/FiloSottile/mkcert) - A simple tool for creating valid and trusted TLS certificates for local development environments (like `localhost`). It helps you get rid of browser warnings when developing with HTTPS.
+*   [**nyxsynth-pqc-x402-bench**](https://github.com/NyxSynth/nyxsynth-pqc-x402-bench) - Zero-dependency Go 1.27 NIST FIPS 203/204 (ML-KEM-768, ML-DSA-65) post-quantum verification and HTTP 402 scoped agent mandate benchmark harness (0.248 ms, 0 allocs) with a TLA+ formal audit surface.
 
 ## API and RPC
 
